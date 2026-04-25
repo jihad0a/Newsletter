@@ -1,0 +1,10 @@
+{
+  "devCommand": "node scripts/vercel-dev.mjs",
+  "routes": [
+    { "handle": "filesystem" },
+    { "src": "^/api/orders$", "dest": "/api/submit-order" },
+    { "src": "^/api/subscribe$", "dest": "/api/subscribe" },
+    { "src": "^/api/contact$", "dest": "/api/contact" },
+    { "src": "^/(.*)$", "dest": "/index.html" }
+  ]
+}
